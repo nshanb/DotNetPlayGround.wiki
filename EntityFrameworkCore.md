@@ -8,4 +8,9 @@ Microsoft.EntityFrameworkCore.SqlServer
 
 
 PM> EntityFrameworkCore\Add-Migration -Name test -Project DAL -StartupProject ConsoleApp
+
 PM> EntityFrameworkCore\Remove-Migration -Project DAL -StartupProject ConsoleApp
+
+PM> ntityFrameworkCore\Scaffold-DbContext -Connection "connString" -Provider Microsoft.EntityFrameworkCore.SqlServer -OutputDir tempkuku -Context kuku -Project CoreDAL -StartupProject ConsoleApp
+
+
